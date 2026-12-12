@@ -72,7 +72,7 @@ export default function Home() {
                 I&apos;m a frontend architect based in New York, working primarily in React, Next.js, and
                 TypeScript. Six years in, I&apos;ve shipped storefront features at Carter&apos;s serving
                 millions of customers, built mission-critical MERN tooling at Cox Communications
-                used by EMS and law enforcement teams, and most recently built Hydra, a
+                used by EMS and law enforcement teams, and built Hydra, a
                 multi-vendor B2B marketplace platform.
               </p>
               <p className="text-muted-foreground text-lg">
@@ -85,8 +85,7 @@ export default function Home() {
               <p className="text-muted-foreground text-lg">
                 On the side I&apos;m building VoceViva, an Italian-learning app — a chance to experiment
                 with typed data models, performance budgets, and simple, joyful UI without a roadmap
-                meeting in sight. The Italian connection isn&apos;t incidental: I&apos;m Sicilian-American and
-                speak Italian at a professional level. Open to senior and staff frontend roles
+                meeting in sight. I speak Italian at a professional level. Open to senior and staff frontend roles
                 where the engineering work is genuinely hard and the team takes craft seriously.
               </p>
             </div>
