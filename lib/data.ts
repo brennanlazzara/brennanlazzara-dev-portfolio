@@ -140,7 +140,7 @@ export const projects: Project[] = [
     title: "PDP Out-of-Stock Handling & UX",
     role: "Senior Frontend Engineer",
     period: "2024",
-    stack: ["Next.js", "TypeScript", "Shopify Commerce API", "React", "Tailwind CSS"],
+    stack: ["Next.js", "TypeScript", "Salesforce Commerce Cloud", "React", "Tailwind CSS"],
     summary:
       "Replaced 404 errors with proper OOS state on PDPs, fixed cursor semantics, and improved crawlability for out-of-stock products.",
     impact: [
