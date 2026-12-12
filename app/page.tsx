@@ -28,7 +28,7 @@ export default function Home() {
             <p className="text-muted-foreground text-lg">
               Side projects and case studies from my recent work — from{" "}
               <strong>Hydra</strong> and <strong>VoceViva</strong> to storefront engineering at
-              Carter&apos;s / OshKosh.
+              Carter&apos;s / OshKosh and platform architecture at Chatterworks.
             </p>
             <p className="text-muted-foreground text-sm">
               Click any card for the full case study.
