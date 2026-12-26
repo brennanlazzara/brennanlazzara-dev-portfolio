@@ -6,6 +6,7 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { StructuredData } from "@/components/structured-data"
 import { ScrollNav } from "@/components/scroll-nav"
+import { SITE_URL } from "@/lib/site"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -22,14 +23,14 @@ export const metadata: Metadata = {
   keywords: ["developer", "portfolio", "web development", "React", "Next.js", "TypeScript"],
   authors: [{ name: "Brennan Lazzara" }],
   creator: "Brennan Lazzara",
-  metadataBase: new URL("https://brennanlazzara.dev"),
+  metadataBase: new URL(SITE_URL),
   alternates: {
-    canonical: "https://brennanlazzara.dev",
+    canonical: SITE_URL,
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://brennanlazzara.dev",
+    url: SITE_URL,
     title: "Brennan Lazzara - Developer Portfolio",
     description:
       "Senior / Staff Frontend Engineer building production systems at scale with React, Next.js, and TypeScript.",
